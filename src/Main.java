@@ -2,14 +2,67 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        System.out.println("Задача 1");
+        int[] one = new int[]{1, 2, 3};
+        double[] two = {1.57, 7.654, 9.986};
+        int[] three = new int[]{21, 22, 23, 24, 25, 27};
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        System.out.println("Задача 2");
+        for (int i = 0; i < one.length; i++) {
+            if (i == one.length - 1) {
+                System.out.print(one[i]);
+                break;
+            }
+            System.out.print(one[i] + ", ");
+        }
+        System.out.println();
+        for (int i = 0; i < two.length; i++) {
+            if (i == two.length - 1) {
+                System.out.print(two[i]);
+                break;
+            }
+            System.out.print(two[i] + ", ");
+        }
+        System.out.println();
+        for (int i = 0; i < three.length; i++) {
+            if (i == three.length - 1) {
+                System.out.print(three[i]);
+                break;
+            }
+            System.out.print(three[i] + ", ");
+        }
+        System.out.println();
+        System.out.println("Задача 3");
+        for (int i = one.length - 1; i >= 0; i--) {
+            if (i > 0) {
+                System.out.print(one[i] + ", ");
+            } else {
+                System.out.print(one[i]);
+            }
+        }
+        System.out.println();
+        for (int i = two.length - 1; i >= 0; i--) {
+            if (i > 0) {
+                System.out.print(two[i] + ", ");
+            } else {
+                System.out.print(two[i]);
+            }
+        }
+        System.out.println();
+        for (int i = three.length - 1; i >= 0; i--) {
+            if (i > 0) {
+                System.out.print(three[i] + ", ");
+            } else {
+                System.out.print(three[i]);
+            }
+        }
+        System.out.println();
+        System.out.println("Задача 4");
+        for (int i = 0; i < one.length; i++) {
+            if (one[i] % 2 != 0) {
+                one[i] += 1;
+            }
+            System.out.print(one[i] + ", ");
         }
     }
 }
